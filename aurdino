@@ -1,0 +1,69 @@
+GitHub Copilot Free
+Usage
+Code completions
+85%
+Chat messages
+10%
+Free responses reset in 6 days. Plan upgrades are temporarily unavailable. Read more.
+Features
+Copilot Chat in GitHub.com
+ Enabled
+You can use Copilot Chat in GitHub.com. Preview features are only available for paid licenses. Learn more about Copilot in GitHub.com.
+
+Copilot CLI
+ Enabled
+You can use GitHub Copilot for assistance in terminal.
+
+Copilot in GitHub Desktop
+ Enabled
+You can use GitHub Copilot for assistance in GitHub Desktop.
+
+Copilot can search the web
+Copilot can answer questions about new trends and give improved answers, via Bing. See Microsoft Privacy Statement
+
+Dashboard Entry Point
+Allows instant chatting when landing on GitHub.com
+
+Copilot cloud agent
+ Disabled
+Delegate tasks to Copilot cloud agent in repositories where it is enabled Learn more.
+
+MCP servers in Copilot
+ Enabled
+Connect MCP servers to Copilot in all Copilot editors and Copilot cloud agent.
+
+Copilot-generated commit messages
+Allow Copilot to suggest commit messages when you make changes on GitHub.com. Learn more about Copilot-generated commit messages.
+
+Copilot Spaces
+ Enabled
+If enabled, you can view and create Copilot Spaces. When disabled, you cannot view or create any Copilot Spaces.
+
+Copilot Spaces Individual Access
+ Enabled
+If enabled, you can create individually owned Copilot Spaces. When disabled, you cannot create individual spaces.
+
+Copilot Spaces Individual Sharing
+ Enabled
+If enabled, you can share individually owned Copilot Spaces. When disabled, you cannot share individual spaces.
+
+Privacy
+Suggestions matching public code
+Copilot can allow or block suggestions matching public code. Learn more about code suggestions.
+
+Allow GitHub to use my data for AI model training
+Allow GitHub to collect and use my Inputs, Outputs, and associated context to train and improve AI models. Read more in the Privacy Statement.
+
+For more information about the data your organization receives regarding your use of GitHub Copilot, please review GitHub's Privacy Statement.
+
+ It can take up to 30 minutes for the changes to take effect. Restart your code editor for the changes to take effect immediately.
+Visibility
+Show Copilot
+
+Enable Copilot for all GitHub features, including navigation bar, search, and dashboard.
+When disabled, Copilot will be hidden and unavailable. This setting does not apply to Copilot search on GitHub Docs.
+
+Get Copilot from an organization
+Organizations can provide their members (including you) and their teams access to GitHub Copilot.
+
+You do not belong to any organizations.
